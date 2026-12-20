@@ -15,8 +15,8 @@
 | Platform Toolset | Visual Studio 2022 (v143) |
 | Platform | Windows |
 | Solution Configuration | Debug |
-| Solution Platform | x64 |
-| SDK | DDC AceXtreme SDK v4.10.2 |
+| Solution Platform | x86 |
+| SDK | DDC AceXtreme SDK v4.10.2 (I could not find v4.9.5 for download) |
 | Library Type | Static Library (.lib) |
 
 
